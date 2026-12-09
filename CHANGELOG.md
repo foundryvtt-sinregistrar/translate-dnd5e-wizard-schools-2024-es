@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- La actividad de Trasposición Benigna muestra «Usar» en español.
+
 ## [1.14.1] - 2026-11-27
 
 ### Changed
