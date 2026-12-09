@@ -2,22 +2,22 @@
   "id": "translate-dnd5e-wizard-schools-2024-es",
   "title": "Translation: D&D5e — 2024 Subclasses: Wizard Schools — Spanish (Babele)",
   "description": "Spanish translation for D&D 2024 SubClasses - Wizard Schools using Babele.",
-  "version": "1.14.1",
-  "compatibility": { "minimum": "14.367", "verified": "14.370" },
+  "version": "1.14.2",
+  "compatibility": { "minimum": "14.367", "verified": "14.371" },
   "authors": [{ "name": "foundryvtt-sinregistrar" }],
   "relationships": {
     "systems": [
       {
         "id": "dnd5e",
         "type": "system",
-        "compatibility": { "minimum": "6.0.3", "verified": "6.1.1" }
+        "compatibility": { "minimum": "6.0.3", "verified": "6.1.2" }
       }
     ],
     "requires": [
       {
         "id": "dnd5e-2024-wizard-schools",
         "type": "module",
-        "compatibility": { "minimum": "2.14.0", "verified": "2.14.1" }
+        "compatibility": { "minimum": "2.14.0", "verified": "2.14.2" }
       },
       { "id": "dnd-players-handbook", "type": "module" },
       {
@@ -31,7 +31,7 @@
   "esmodules": ["scripts/converters.mjs", "scripts/babele-register.mjs"],
   "url": "https://github.com/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es",
   "manifest": "https://github.com/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es/releases/latest/download/module.json",
-  "download": "https://github.com/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es/releases/download/v1.14.1/translate-dnd5e-wizard-schools-2024-es.zip",
+  "download": "https://github.com/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es/releases/download/v1.14.2/translate-dnd5e-wizard-schools-2024-es.zip",
   "bugs": "https://github.com/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es/issues",
   "readme": "https://github.com/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es/blob/main/README.md",
   "changelog": "https://github.com/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es/releases",

@@ -2,9 +2,15 @@
 
 ## [Unreleased]
 
+## [1.14.2] - 2026-12-09
+
 ### Fixed
 
 - La actividad de Trasposición Benigna muestra «Usar» en español.
+
+### Changed
+
+- Compatibilidad probada con Foundry VTT 14.371, D&D5e 6.1.2 y Escuelas de Mago 2.14.2.
 
 ## [1.14.1] - 2026-11-27
 
