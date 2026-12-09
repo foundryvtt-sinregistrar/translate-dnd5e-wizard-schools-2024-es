@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [1.14.5] - 2026-12-09
+
+### Changed
+
+- Simulación de reincidencia en QA de la etiqueta «Use» de Trasposición Benigna.
+
 ## [1.14.2] - 2026-12-09
 
 ### Fixed
