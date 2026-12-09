@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [1.14.3] - 2026-12-09
+
+### Changed
+
+- Simulación de QA que recupera deliberadamente la etiqueta genérica «Use» de Trasposición Benigna.
+
 ## [1.14.2] - 2026-12-09
 
 ### Fixed
