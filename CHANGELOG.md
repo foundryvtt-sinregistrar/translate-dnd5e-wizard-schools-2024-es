@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [1.14.6] - 2026-12-09
+
+### Fixed
+
+- Simulación de la segunda recuperación de la etiqueta «Usar» de Trasposición Benigna.
+
 ## [1.14.5] - 2026-12-09
 
 ### Changed
