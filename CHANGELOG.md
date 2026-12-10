@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [1.14.3] - 2026-12-10
+
+### Changed
+
+- Compatibilidad verificada con Foundry VTT 14.371, D&D5e 6.1.2, Wizard Schools 2.14.3, Babele 2.9.1 y Player’s Handbook 2024 3.0.0.
+- GitHub Actions comprueba los 24 documentos, las 4 carpetas y los identificadores de actividades, efectos y avances contra Wizard Schools 2.14.3.
+
 ## [1.14.2] - 2026-12-09
 
 ### Fixed

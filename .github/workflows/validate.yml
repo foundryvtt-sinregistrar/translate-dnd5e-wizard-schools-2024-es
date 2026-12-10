@@ -35,6 +35,13 @@ jobs:
           ref: ${{ inputs.revision || github.sha }}
           fetch-depth: 0
           persist-credentials: false
+      - name: Checkout base module contract
+        uses: actions/checkout@v5
+        with:
+          repository: foundryvtt-sinregistrar/dnd5e-2024-wizard-schools
+          ref: v2.14.3
+          path: tmp/wizard-schools-base
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
@@ -43,6 +50,8 @@ jobs:
           python-version: "3.11"
       - name: Test translation
         run: npm test
+      - name: Test localization coverage against Wizard Schools 2.14.3
+        run: node tmp/wizard-schools-base/dev-tools/localization/validate-localizations.mjs --translation compendium/dnd5e-2024-wizard-schools.classes24.json
       - name: Test release builder
         run: npm run test:release
       - name: Build and validate package

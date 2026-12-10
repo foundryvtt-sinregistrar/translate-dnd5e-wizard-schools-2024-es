@@ -6,7 +6,7 @@
   <img src="docs/foundry/assets/banner-wizard-schools-es.webp" alt="D&D5e Wizard Schools: Spanish Translation">
 </p>
 
-![Foundry minimum](https://img.shields.io/badge/Foundry_min-14.367%2B-green) ![Foundry verified](https://img.shields.io/badge/Foundry_verified-14.370-blue) ![dnd5e minimum](https://img.shields.io/badge/dnd5e_min-6.0.3%2B-blue) ![dnd5e verified](https://img.shields.io/badge/dnd5e_verified-6.1.1-blue) ![Babele minimum](https://img.shields.io/badge/Babele_min-2.9.1%2B-orange) ![PHB 2024 required](https://img.shields.io/badge/PHB_2024-required-orange)
+![Foundry minimum](https://img.shields.io/badge/Foundry_min-14.367%2B-green) ![Foundry verified](https://img.shields.io/badge/Foundry_verified-14.371-blue) ![dnd5e minimum](https://img.shields.io/badge/dnd5e_min-6.0.3%2B-blue) ![dnd5e verified](https://img.shields.io/badge/dnd5e_verified-6.1.2-blue) ![Babele minimum](https://img.shields.io/badge/Babele_min-2.9.1%2B-orange) ![PHB 2024 required](https://img.shields.io/badge/PHB_2024-required-orange)
 
 ![Foundry VTT](https://img.shields.io/badge/Foundry_VTT-14.367%2B-green) ![dnd5e](https://img.shields.io/badge/dnd5e-6.0.3%2B-blue)
 [![Latest release](https://img.shields.io/github/v/release/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es?label=release)](https://github.com/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es/releases/latest)
@@ -16,14 +16,14 @@ Babele translation for **D&D 2024 — Wizard Schools**. It translates the four f
 
 ## Status
 
-Compatible with Foundry VTT 14.367 or newer, dnd5e 6.0.3 or newer, Babele 2.9.1 or newer, and base module 2.14.0 or newer.
+Version **1.14.3** was verified with Foundry VTT **14.371**, D&D5e **6.1.2**, Wizard Schools **2.14.3**, Babele **2.9.1**, and Player’s Handbook 2024 **3.0.0**.
 
 ## Requirements
 
 - Foundry VTT 14.367 or newer.
 - The dnd5e system 6.0.3 or newer.
-- `dnd5e-2024-wizard-schools` 2.14.0 or newer.
-- The official PHB 2024 module.
+- `dnd5e-2024-wizard-schools` 2.14.0 or newer. Use 2.14.3 for the Split Enchantment and Undead Thralls fixes.
+- The official PHB 2024 module, version 2.2.0 or newer.
 - Babele 2.9.1 or newer.
 
 ## Installation

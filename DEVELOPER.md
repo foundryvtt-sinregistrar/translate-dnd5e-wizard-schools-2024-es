@@ -12,6 +12,8 @@ python -B dev-tools/buildScripts/build_release.py --dist dist
 
 The builder creates a versioned ZIP, the ZIP referenced by `module.json`, an external manifest, and `SHA256SUMS.txt`. It reads from a committed Git reference, so an ordinary build requires a clean working tree. Use `--ref <commit-or-tag>` to inspect another revision.
 
+GitHub Actions checks the Spanish compendium against Wizard Schools v2.14.3 using the base module’s localization validator. Update that checkout and the verified base-module version in the manifest together.
+
 ## Release procedure
 
 1. Move completed notes from `[Unreleased]` to `[X.Y.Z] - YYYY-MM-DD` in `CHANGELOG.md`.
