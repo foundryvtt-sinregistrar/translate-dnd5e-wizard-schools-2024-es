@@ -6,74 +6,85 @@
   <img src="docs/foundry/assets/banner-wizard-schools-es.webp" alt="D&D5e Wizard Schools: Spanish Translation">
 </p>
 
-![Foundry minimum](https://img.shields.io/badge/Foundry_min-14.367%2B-green) ![Foundry verified](https://img.shields.io/badge/Foundry_verified-14.371-blue) ![dnd5e minimum](https://img.shields.io/badge/dnd5e_min-6.0.3%2B-blue) ![dnd5e verified](https://img.shields.io/badge/dnd5e_verified-6.1.2-blue) ![Babele minimum](https://img.shields.io/badge/Babele_min-2.9.1%2B-orange) ![PHB 2024 required](https://img.shields.io/badge/PHB_2024-required-orange)
-
-![Foundry VTT](https://img.shields.io/badge/Foundry_VTT-14.367%2B-green) ![dnd5e](https://img.shields.io/badge/dnd5e-6.0.3%2B-blue)
 [![Latest release](https://img.shields.io/github/v/release/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es?label=release)](https://github.com/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es/releases/latest)
 [![Total downloads](https://img.shields.io/github/downloads/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es/total?label=total%20downloads)](https://github.com/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es/releases)
 
-Babele translation for **D&D 2024 — Wizard Schools**. It translates the four folders and all visible fields of their 24 documents by stable ID, without duplicating the base compendium.
+Spanish translation for **D&D 2024 — Wizard Schools** using Babele.
 
-## Status
+## Compatibility
 
-Version **1.14.3** was verified with Foundry VTT **14.371**, D&D5e **6.1.2**, Wizard Schools **2.14.3**, Babele **2.9.1**, and Player’s Handbook 2024 **3.0.0**.
+Minimum versions and versions verified with translation release **1.14.3**.
 
-## Requirements
+| Component | Minimum version | Verified version |
+| --- | --- | --- |
+| Foundry VTT | 14.367 | 14.371 |
+| dnd5e | 6.0.3 | 6.1.2 |
+| Player’s Handbook 2024 | 2.2.0 | 3.0.0 |
+| Babele | 2.9.1 | 2.9.1 |
+| Wizard Schools (base module) | 2.14.0 | 2.14.3 |
 
-- Foundry VTT 14.367 or newer.
-- The dnd5e system 6.0.3 or newer.
-- `dnd5e-2024-wizard-schools` 2.14.0 or newer. Use 2.14.3 for the Split Enchantment and Undead Thralls fixes.
-- The official PHB 2024 module, version 2.2.0 or newer.
-- Babele 2.9.1 or newer.
+Use base module **2.14.3** for the Split Enchantment and Undead Thralls fixes.
 
 ## Installation
 
-Install from Foundry using this manifest:
+1. Install the [base module](https://github.com/foundryvtt-sinregistrar/dnd5e-2024-wizard-schools/blob/main/README.en.md), PHB 2024, and Babele.
+2. In Foundry’s Add-on Modules browser, select **Install Module**.
+3. Paste this URL into the manifest field and install the translation.
 
-```text
-https://github.com/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es/releases/latest/download/module.json
-```
+   ```text
+   https://github.com/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es/releases/latest/download/module.json
+   ```
 
 ## Activation and use
 
-Enable the translation, base module, Babele, PHB 2024, and dnd5e. Select Spanish as Foundry's language and reload the world.
+1. Open a dnd5e world.
+2. Enable the base module, PHB 2024, Babele, and this translation module.
+3. Set Foundry’s language to **Spanish (Español)** and reload the world.
+4. Open the **D&D 2024 - Escuelas de Mago** compendium and check that the Conjurer’s level 6 feature appears as **Trasposición Benigna**.
 
-## Updating
+## Translation scope
 
-Update the base module before the translation. Imported actor copies do not synchronize automatically.
+Babele translates **24 documents in 4 folders**. It localizes names, descriptions, and visible text for sources, activities, effects, and advancements. This includes range and target text and the `Subclass Features` advancement title, which appears as `Rasgos de subclase`.
 
-## Included content
+The translation preserves IDs, UUIDs, and mechanical data in the base module’s documents.
 
-Translates the four folders and their 24 documents while preserving document, activity, effect, and advancement IDs.
-
-## Limitations
-
-It translates visible fields only; it neither replaces nor duplicates documents, and it does not modify base-module mechanical data.
-
-## Support and contributions
-
-Report issues in the [translation repository](https://github.com/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es/issues).
-
-## Development
-
-This repository is the template for other translations. Register only the target language in `babele-register.mjs` and retain every ID in the translation JSON. See [CHANGELOG.md](CHANGELOG.md) for version history.
+[Feature progression table in the base module](https://github.com/foundryvtt-sinregistrar/dnd5e-2024-wizard-schools/blob/main/README.en.md#activation-and-use)
 
 ## Screenshots
 
-The four Wizard schools included in the translation:
+The four translated Wizard schools.
 
 ![Conjurer, Enchanter, Necromancer, and Transmuter](docs/foundry/assets/four-wizard-schools-es.webp)
 
-Choosing a Wizard school when the character reaches level 3, with the base compendium in English:
+Picker with the Spanish translation and Babele.
 
-![Level 3 Wizard school selector in English](docs/foundry/assets/screenshots/Wizard-level3-choise-school-en.png)
+![Level 3 Wizard school picker in Spanish](docs/foundry/assets/screenshots/Wizard-level3-choise-school-es.png)
 
-The same screen with the Spanish translation enabled:
+The same picker with the base compendium in English.
 
-![Selector de escuela de mago de nivel 3 en español](docs/foundry/assets/screenshots/Wizard-level3-choise-school-es.png)
+![Level 3 Wizard school picker in English](docs/foundry/assets/screenshots/Wizard-level3-choise-school-en.png)
 
-See also the [public Foundry package description](docs/foundry/description-foundry.html).
+## Updating
+
+Update the base module first, then the translation. Copies already imported into character sheets retain the data they were imported with. Consult the translated compendium to incorporate changes.
+
+Each release includes the installable ZIP, a `module.json` manifest, and the `SHA256SUMS.txt` checksum file. [Changelog](CHANGELOG.md)
+
+## Limitations
+
+The translation covers this compendium. The dnd5e system text and PHB 2024 compendia require their own translations.
+
+## Support
+
+- [Translation issues](https://github.com/foundryvtt-sinregistrar/translate-dnd5e-wizard-schools-2024-es/issues) for errors in the Spanish text.
+- [Base module issues](https://github.com/foundryvtt-sinregistrar/dnd5e-2024-wizard-schools/issues) for problems with feature behavior.
+- [Public Foundry package description](docs/foundry/description-foundry.html).
+
+## Development
+
+- [Development and release guide](DEVELOPER.md) with validation steps, including `npm test`.
+- [Base module localization and ID contract](https://github.com/foundryvtt-sinregistrar/dnd5e-2024-wizard-schools/blob/main/LOCALIZATION.md).
 
 ## License and credits
 
-See [LICENSE.md](LICENSE.md). Published releases contain the installable ZIP, external `module.json`, and `SHA256SUMS.txt`.
+Translation maintained by `foundryvtt-sinregistrar`. [MIT license](LICENSE.md)
