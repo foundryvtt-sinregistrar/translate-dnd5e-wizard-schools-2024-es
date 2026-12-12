@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Expose common npm validation, behavior tests and release commands without adding dependencies; validate JSON and declared entry points in CI.
+
 - Separate build tools and update tests, CI and maintenance references; retain historical-ref profile support and module-specific release behavior.
 
 - Standardize documentation layout and module instructions; preserve translation content, runtime paths and release-specific contracts.

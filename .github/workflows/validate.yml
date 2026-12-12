@@ -48,6 +48,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Validate manifest and translation JSON
+        run: npm run validate
       - name: Test translation
         run: npm test
       - name: Test localization coverage against Wizard Schools 2.14.3
