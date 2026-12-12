@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Standardize documentation layout and module instructions; preserve translation content, runtime paths and release-specific contracts.
+
 ## [1.14.3] - 2026-12-10
 
 ### Changed
@@ -43,7 +45,7 @@
 
 ### Added
 
-- Pruebas de regresión y evidencia de validación en `dev-tools/VALIDACION-COMPATIBILIDAD-6X.md`.
+- Pruebas de regresión y evidencia de validación en `docs/reports/compatibility-6x-validation.md`.
 
 
 - Renamed the module and repository to `translate-dnd5e-wizard-schools-2024-es`.

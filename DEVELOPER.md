@@ -1,5 +1,14 @@
 # Development and release guide
 
+## Common module skeleton
+
+See [architecture](docs/architecture.md) and the [release checklist](docs/release-checklist.md). Essential documentation stays at the root; general reports are in `docs/reports/`; specialized export/translation manuals stay beside their tools. Private sources are ignored, never distribution content. New private material uses `local/`, temporary output `tmp/`, releases `dist/`.
+
+The standard commands are `npm run validate`, `npm test`, `npm run test:release` and `npm run build:release -- --ref HEAD --dist tmp/release-check`. In PowerShell use `npm.cmd` if `npm.ps1` is blocked. Node 24, Python 3.11+ and Git suffice for portable checks; private sources and adjacent modules may enable additional integration tests.
+
+This structural update preserves runtime, translations, manifest, publication contracts and the historical guidance below. Compatibility numbers in older evidence are not new verification; the current manifest is authoritative. A local installation is not an active-world test.
+
+
 ## Checks
 
 Run these commands from the repository root:
