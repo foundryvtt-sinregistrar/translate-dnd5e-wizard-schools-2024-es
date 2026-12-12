@@ -16,7 +16,7 @@ Run these commands from the repository root:
 ```sh
 npm test
 npm run test:release
-python -B dev-tools/buildScripts/build_release.py --dist dist
+python -B dev-tools/build/build_release.py --dist dist
 ```
 
 The builder creates a versioned ZIP, the ZIP referenced by `module.json`, an external manifest, and `SHA256SUMS.txt`. It reads from a committed Git reference, so an ordinary build requires a clean working tree. Use `--ref <commit-or-tag>` to inspect another revision.

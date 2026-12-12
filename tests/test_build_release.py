@@ -8,7 +8,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "dev-tools" / "buildScripts" / "build_release.py"
+SCRIPT = ROOT / "dev-tools" / "build" / "build_release.py"
 SPEC = importlib.util.spec_from_file_location("build_release", SCRIPT)
 BUILD_RELEASE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(BUILD_RELEASE)
@@ -16,7 +16,7 @@ SPEC.loader.exec_module(BUILD_RELEASE)
 
 class ReleaseConfigurationTests(unittest.TestCase):
     def test_profile_matches_manifest_identity(self):
-        profile = json.loads((ROOT / "dev-tools" / "buildScripts" / "release-profile.json").read_text(encoding="utf-8"))
+        profile = json.loads((ROOT / "dev-tools" / "build" / "release-profile.json").read_text(encoding="utf-8"))
         manifest = json.loads((ROOT / "module.json").read_text(encoding="utf-8"))
         self.assertEqual(profile["archive_name"], manifest["id"])
         self.assertEqual(profile["manifest_channel"], "latest")

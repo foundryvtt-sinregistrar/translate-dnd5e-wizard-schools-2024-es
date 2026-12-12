@@ -62,7 +62,7 @@ jobs:
         run: |
           args=(--dist dist --ref "$SELECTED_REF")
           if [[ -n "$RELEASE_TAG" ]]; then args+=(--release-tag "$RELEASE_TAG"); fi
-          python -B dev-tools/buildScripts/build_release.py "${args[@]}"
+          python -B dev-tools/build/build_release.py "${args[@]}"
       - name: Upload validated package
         uses: actions/upload-artifact@v4
         with:

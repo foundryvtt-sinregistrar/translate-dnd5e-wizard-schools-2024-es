@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Separate build tools and update tests, CI and maintenance references; retain historical-ref profile support and module-specific release behavior.
+
 - Standardize documentation layout and module instructions; preserve translation content, runtime paths and release-specific contracts.
 
 ## [1.14.3] - 2026-12-10

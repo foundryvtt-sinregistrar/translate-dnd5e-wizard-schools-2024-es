@@ -44,7 +44,10 @@ def manifest_for(root: Path, commit: str) -> tuple[bytes, dict]:
 
 
 def profile_for(root: Path, commit: str) -> dict:
-    path = "dev-tools/buildScripts/release-profile.json"
+    path = "dev-tools/build/release-profile.json"
+    # Old commits retain their original profile path and publication contract.
+    if not run_git(root, "ls-tree", "--name-only", commit, "--", path).strip():
+        path = "dev-tools/buildScripts/release-profile.json"
     profile = {"archive_name": "", "manifest_channel": "latest"}
     if run_git(root, "ls-tree", "--name-only", commit, "--", path).strip():
         custom = json.loads(run_git(root, "show", f"{commit}:{path}"))
